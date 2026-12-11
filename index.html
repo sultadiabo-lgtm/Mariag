@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Aïcha &amp; Moussa – Invitation au mariage</title>
+<meta name="claude:search" content="Page d’invitation de mariage de démonstration, en français. On y voit les noms des mariés, un compte à rebours, le programme de la journée, le lieu avec un lien vers la carte, un bouton de confirmation par WhatsApp et une section cadeaux par Mobile Money. Style simple et moderne, pensé pour téléphone. Autres noms : carte d’invitation en ligne, faire-part numérique.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF8F6; --surface:#FFFFFF; --ink:#2B1620; --muted:#7A5A66; --line:#F0D9DE;
+  --accent:#7A1F3D; --accent-ink:#FFFFFF; --tint:#FBE4E9; --gold:#B8862B;
+  --serif:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1C0E15; --surface:#2A1620; --ink:#F7EBEE; --muted:#C9A9B3; --line:#432633;
+    --accent:#F08BAA; --accent-ink:#2A0F19; --tint:#35192A; --gold:#E2B764; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1C0E15; --surface:#2A1620; --ink:#F7EBEE; --muted:#C9A9B3; --line:#432633;
+  --accent:#F08BAA; --accent-ink:#2A0F19; --tint:#35192A; --gold:#E2B764; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+main{max-width:640px;margin:0 auto;padding:0 20px 56px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+section:first-child{border-top:0}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(46px,14vw,76px);letter-spacing:-.01em}
+h2{font-size:30px;margin-bottom:14px;color:var(--accent)}
+p{margin:0 0 12px}
+.muted{color:var(--muted)}
+.hero{padding:40px 16px 40px;margin-top:16px;text-align:center;border-radius:28px;background:linear-gradient(165deg,var(--tint),var(--bg) 75%)}
+.hero .amp{display:block;font-size:.55em;color:var(--gold);margin:4px 0}
+.hero p.lead{margin-top:22px;font-size:19px}
+.date{margin-top:6px;font-weight:600}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center;margin-top:8px}
+.count div{background:var(--tint);border-radius:14px;padding:16px 4px}
+.count b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1}
+.count span{font-size:14px;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.steps li{position:relative;padding:0 0 22px 18px}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:"";position:absolute;left:-29px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.steps b{display:block}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font:600 16px var(--sans);padding:14px 22px;border-radius:12px;border:0;cursor:pointer;min-height:48px}
+.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent);padding:12px 20px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.pay{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pay b{font-size:19px;letter-spacing:.02em}
+.pay small{display:block;color:var(--muted)}
+.copy{min-height:44px;padding:10px 16px;font-size:15px}
+.cover{width:190px;height:190px;border-radius:50%;margin:0 auto 24px;overflow:hidden;background:var(--tint);border:4px solid var(--gold)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{background:var(--tint)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{aspect-ratio:1;border:0;padding:0;border-radius:12px;overflow:hidden;cursor:pointer;display:block}
+.tile.ph{cursor:default}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+#box{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0px));z-index:20;cursor:pointer}
+#box img{max-width:100%;max-height:100%;border-radius:8px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:8px 0 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="hero">
+  <div class="cover" id="cover"></div>
+  <p class="muted" style="margin-bottom:18px">Nous nous marions et vous êtes invités</p>
+  <h1>Aïcha <span class="amp">et</span> Moussa</h1>
+  <p class="lead">Samedi 20 février 2027<br>Ouagadougou, Burkina Faso</p>
+</section>
+
+<section>
+  <h2>Plus que quelques jours</h2>
+  <div class="count" id="count" aria-live="off">
+    <div><b id="d">--</b><span>jours</span></div>
+    <div><b id="h">--</b><span>heures</span></div>
+    <div><b id="m">--</b><span>minutes</span></div>
+    <div><b id="s">--</b><span>secondes</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Notre histoire en photos</h2>
+  <div class="grid" id="grid"></div>
+  <p class="muted" id="phnote" style="margin-top:12px">Illustrations de démonstration : les vraies photos du couple les remplaceront. Touchez une image pour l’agrandir.</p>
+</section>
+
+<section>
+  <h2>Le programme</h2>
+  <ol class="steps">
+    <li><b>09h00 – Mairie</b>Mariage civil, en présence des familles.</li>
+    <li><b>11h30 – Église</b>Bénédiction nuptiale.</li>
+    <li><b>15h00 – Réception</b>Repas, musique et danse jusqu’au soir.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Le lieu de la réception</h2>
+  <p><b>Salle des fêtes Les Palmiers</b><br>Ouaga 2000, Ouagadougou</p>
+  <p class="muted">Un parking est disponible sur place. Prévoyez d’arriver 15 minutes avant le début.</p>
+  <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ouaga+2000+Ouagadougou">Ouvrir dans Google Maps</a>
+</section>
+
+<section>
+  <h2>Confirmez votre présence</h2>
+  <p>Dites-nous si vous venez, avant le 31 janvier 2027.</p>
+  <a class="btn" target="_blank" rel="noopener" id="rsvp" href="https://wa.me/22600000000?text=Bonjour%2C%20je%20confirme%20ma%20pr%C3%A9sence%20au%20mariage%20d%E2%80%99A%C3%AFcha%20et%20Moussa.">Confirmer sur WhatsApp</a>
+</section>
+
+<section>
+  <h2>Vous ne pouvez pas venir ?</h2>
+  <p>Votre pensée nous touche déjà. Si vous souhaitez nous offrir un cadeau malgré la distance, vous pouvez envoyer un don par Mobile Money.</p>
+  <div class="card pay">
+    <div><small>Orange Money</small><b id="n1">70 00 00 00</b></div>
+    <button class="btn alt copy" data-n="n1">Copier</button>
+  </div>
+  <div class="card pay">
+    <div><small>Moov Money</small><b id="n2">60 00 00 00</b></div>
+    <button class="btn alt copy" data-n="n2">Copier</button>
+  </div>
+  <p class="muted">Au nom de Moussa Ouédraogo. Merci du fond du cœur.</p>
+</section>
+
+<footer>Page de démonstration. Les noms, lieux et numéros sont fictifs.</footer>
+</main>
+
+<div id="box" role="dialog" aria-label="Photo agrandie"><img alt=""></div>
+
+<script>
+(function(){
+  /* Photos : ajouter ici les adresses des images (data: ou /_blob/...). Vide = emplacements de démonstration. */
+  var PHOTOS={cover:"",gallery:[]};
+  var box=document.getElementById("box"),boxImg=box.querySelector("img");
+  function H(x,y,s,c){return `<path transform='translate(${x} ${y}) scale(${s})' d='M0 10C-18-4-8-20 0-9C8-20 18-4 0 10Z' fill='${c}'/>`}
+  function art(i){
+    var C=[['#7A1F3D','#E58AA6'],['#B07A1E','#F6D9A0'],['#2F6B5A','#F3D9B1'],['#5B2A6B','#F0B6C8'],['#B5483A','#FFD9A8'],['#7A1F3D','#C8963E']][i%6];
+    var S=[
+      `<circle cx='80' cy='74' r='16' fill='#fff'/><path d='M54 162c0-36 12-62 26-62s26 26 26 62z' fill='#fff'/><circle cx='124' cy='80' r='15' fill='#FFE9C7'/><path d='M100 162c0-32 10-54 24-54s24 22 24 54z' fill='#FFE9C7'/>${H(102,40,1.6,'#fff')}`,
+      `<circle cx='86' cy='112' r='34' fill='none' stroke='#fff' stroke-width='9'/><circle cx='118' cy='112' r='34' fill='none' stroke='#FFE9C7' stroke-width='9'/><path d='M95 56l9-14 9 14-9 12z' fill='#fff'/>`,
+      `<path d='M100 172V122M100 172L68 130M100 172L132 130' stroke='#fff' stroke-width='5' fill='none'/><circle cx='100' cy='104' r='20' fill='#fff'/><circle cx='66' cy='118' r='16' fill='#FFD1DC'/><circle cx='134' cy='118' r='16' fill='#FFE9C7'/><circle cx='100' cy='104' r='7' fill='#C8963E'/>`,
+      `<rect x='58' y='122' width='84' height='36' rx='7' fill='#fff'/><rect x='74' y='90' width='52' height='32' rx='7' fill='#FFE9C7'/><rect x='90' y='64' width='20' height='26' rx='6' fill='#fff'/>${H(100,50,1,'#fff')}`,
+      `<path d='M58 166V104a42 42 0 0 1 84 0v62z' fill='none' stroke='#fff' stroke-width='8'/><circle cx='100' cy='76' r='13' fill='#FFE9C7'/><circle cx='70' cy='160' r='11' fill='#fff'/><circle cx='130' cy='160' r='11' fill='#FFE9C7'/>`,
+      `${H(78,98,3.4,'#fff')}${H(128,82,2.2,'#FFE9C7')}${H(138,138,1.4,'#fff')}`
+    ][i%6];
+    return 'data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='${C[0]}'/><stop offset='1' stop-color='${C[1]}'/></linearGradient></defs><rect width='200' height='200' fill='url(#g)'/>${S}</svg>`);
+  }
+  function openBox(src){boxImg.src=src;box.style.display="flex"}
+  function closeBox(){box.style.display="none";boxImg.removeAttribute("src")}
+  box.addEventListener("click",closeBox);
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")closeBox()});
+  var coverEl=document.getElementById("cover");
+  var ci=document.createElement("img");ci.src=PHOTOS.cover||art(0);ci.alt="Aïcha et Moussa";coverEl.appendChild(ci);
+  var grid=document.getElementById("grid"),total=PHOTOS.gallery.length||6;
+  for(var k=0;k<total;k++){
+    var f=document.createElement("button");f.type="button";f.className="tile";
+    if(PHOTOS.gallery[k]){
+      var g=document.createElement("img");g.src=PHOTOS.gallery[k];g.alt="Photo "+(k+1);g.loading="lazy";f.appendChild(g);
+      (function(s){f.addEventListener("click",function(){openBox(s)})})(PHOTOS.gallery[k]);
+    }else{var a=art(k),g2=document.createElement("img");g2.src=a;g2.alt="Illustration "+(k+1);f.appendChild(g2);(function(s){f.addEventListener("click",function(){openBox(s)})})(a)}
+    grid.appendChild(f);
+  }
+  if(PHOTOS.gallery.length){document.getElementById("phnote").style.display="none"}
+
+  var target=new Date("2027-02-20T09:00:00").getTime();
+  function pad(n){return n<10?"0"+n:""+n}
+  function tick(){
+    var t=Math.max(0,target-Date.now());
+    var s=Math.floor(t/1000);
+    document.getElementById("d").textContent=Math.floor(s/86400);
+    document.getElementById("h").textContent=pad(Math.floor(s%86400/3600));
+    document.getElementById("m").textContent=pad(Math.floor(s%3600/60));
+    document.getElementById("s").textContent=pad(s%60);
+  }
+  tick();setInterval(tick,1000);
+
+  var btns=document.querySelectorAll(".copy");
+  for(var i=0;i<btns.length;i++){
+    btns[i].addEventListener("click",function(){
+      var b=this,el=document.getElementById(b.getAttribute("data-n"));
+      var txt=el.textContent.replace(/\s/g,"");
+      function done(){var o=b.textContent;b.textContent="Copié";setTimeout(function(){b.textContent=o},1800)}
+      function fallback(){
+        try{
+          var r=document.createRange();r.selectNodeContents(el);
+          var sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);
+          document.execCommand("copy");sel.removeAllRanges();done();
+        }catch(e){}
+      }
+      try{
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(txt).then(done,fallback);
+        }else{fallback()}
+      }catch(e){fallback()}
+    });
+  }
+})();
+</script>
+</body>
+</html>
